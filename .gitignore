@@ -23,3 +23,10 @@ Thumbs.db
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Tutorial files
+datatypes.py
+hello.py
+input.py
+Strings.py
+variable.py
